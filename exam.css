@@ -1,0 +1,28 @@
+.exam{max-width:1050px;margin:auto}
+.exam section{margin-bottom:18px}
+.exam .ticketHero{background:linear-gradient(115deg,#fce4ec,#fffafa);padding:30px}
+.exam h1{font-size:clamp(30px,4vw,42px)}
+.examLevels,.examChoices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.examLevels>div{border-radius:16px;display:flex;justify-content:space-between;align-items:center;padding:15px 18px;gap:6px;flex-wrap:wrap;border:1px solid #fff9}
+.examLevels span{font-size:13px}
+.examChoices{grid-template-columns:1fr 1fr;margin:14px 0}
+.examChoices button,.grading button{border:1px solid #f0dfe6;justify-content:center}
+.exam button[aria-pressed=true]{outline:1px solid #df92b6}
+.exam input,.exam textarea{border:1px solid #ead6df;border-radius:12px;padding:11px;background:#fffcfd;font-weight:400}
+.exam input{width:100px}.exam textarea{margin:8px 0 16px;width:100%;line-height:1.7;resize:vertical;font-size:16px}
+.exam textarea:focus,.exam input:focus{outline:2px solid #e590b6;background:white}
+.examPart{scroll-margin-top:125px}
+.examPart h2{margin:18px 0 22px;font-size:clamp(17px,2vw,21px)}
+.examPart label{font-weight:600}
+.exam .examBar{position:sticky;top:4px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;z-index:3;box-shadow:0 5px 22px #85445c16;padding:12px 18px;font-variant-numeric:tabular-nums}
+.exam .examBar button{padding:7px 11px}
+.written{padding:18px;border-radius:14px;background:#fff6f9;margin:18px 0}
+.written p{white-space:pre-wrap;color:#49333f}.written b{display:block;margin-top:12px}.written b:first-child{margin:0}
+.exam .solution{margin:20px 0;padding:17px}
+.solution summary{display:flex;gap:10px;align-items:center;color:#933967;font-weight:650}
+.solution summary:after{content:'＋';margin-left:auto}
+.solution[open] summary:after{content:'−'}
+.exam .historyRow,.exam .reviewRow{text-align:left;width:100%;flex-wrap:wrap;gap:9px;margin-top:12px;border:var(--border);padding:14px}
+.exam .reviewRow{background:#fff5f8;flex-wrap:nowrap;justify-content:space-between}
+.exam button{overflow-wrap:anywhere}.exam .tag{font-size:14px;font-weight:550}.exam .grading button{min-width:42px}
+@media(max-width:690px){.exam .ticketHero{padding:17px}.examLevels{gap:6px}.examLevels>div{padding:10px 5px;flex-direction:column;font-size:13px}.examLevels span{font-size:11px}.examChoices{grid-template-columns:1fr;gap:9px}.exam .examBar{justify-content:center;padding:9px}.exam .examBar .bar{gap:5px;font-size:14px}.examPart{scroll-margin-top:153px}.exam .grading b{width:100%}.exam .grading{gap:6px}.exam .solution{padding:12px}.exam .historyRow{padding:9px}.exam .tag{font-size:12px}.exam .historyRow .bar{gap:5px}.exam .historyRow span{font-size:12px}.exam .answer{font-size:var(--font)}}

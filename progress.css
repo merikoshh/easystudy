@@ -1,0 +1,40 @@
+.analytics{max-width:1200px;margin:0 auto}
+.analytics section{margin-bottom:19px}
+.analytics .summaryTop{padding:25px 28px;background:linear-gradient(112deg,#fce4ec,#fffafc)}
+.summaryTop h2{margin:3px 0;font-size:clamp(18px,2vw,25px)}
+.summaryTop>.bar{gap:19px}
+.stattiles,.mapGrid,.badgelist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.stattiles{margin-top:19px}
+.stattiles button{padding:14px;background:#ffffffdc;text-align:left;font-size:14px}
+.stattiles button.selected,.stattiles button:hover{background:#fbe2ed;box-shadow:inset 0 0 0 1px #d96c9f88}
+.stattiles button b{margin-left:auto;font-size:20px}.stattiles svg,.analytics h3 svg{color:#b85381}
+.analytics .levels{margin:0 0 20px}
+.analytics .level{padding:16px}
+.analytics .level .mt-5{margin-top:14px}
+.legend{margin:14px 0 19px;gap:8px 20px}
+.legend span{display:flex;align-items:center;gap:7px;font-size:13px;color:#725967}
+.legend i{width:14px;height:14px;border-radius:5px}
+.sq0{background:#ececf0;color:#625f69}.sq1{background:#fce2ed;color:#8e365c}.sq2{background:#ffebae;color:#734b19}.sq3{background:#d9efdd;color:#275c3e}
+.mapGrid{gap:clamp(12px,2vw,30px)}.mapGrid>div>b{font-size:14px}
+.numbers{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:9px}
+.numbers button{justify-content:center;border-radius:10px;padding:0;min-height:37px;font-size:14px;font-weight:640;font-variant-numeric:tabular-nums}
+.numbers button:hover,.numbers button:focus-visible{outline:2px solid #ba5383;background:#fff;color:#872e5d;transform:translateY(-2px)}
+.analytics details{padding:13px;font-size:14px}
+.analytics details:last-child{margin-bottom:0}
+.analytics details button,.statlinks button{padding:6px 9px;font-size:13px}
+.statlinks{margin-top:12px;gap:5px}.statlinks button{background:white;border:var(--border)}
+.resultGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+.resultGrid strong{display:block;font-size:23px;margin-top:18px}
+.analytics p{font-size:14px}
+.resultGrid section>button{margin-top:10px;color:#a23d71;padding:8px}
+.scoreline{display:flex;align-items:center;justify-content:space-between;border-bottom:var(--border);padding:12px 0;gap:8px;font-size:14px}
+.scoreline b{font-weight:600;text-align:right}
+.badgelist{margin-top:16px}.badgelist span{display:flex;gap:9px;align-items:center;font-size:14px;padding:14px;border-radius:14px;background:#f5f3f5;color:#766a71}
+.badgelist .won{color:#784923;background:linear-gradient(120deg,#ffefc9,#fff4e8);font-weight:620}
+.reward{position:fixed;bottom:22px;right:24px;padding:16px 18px;display:flex;gap:14px;align-items:center;z-index:12;background:#fffaf6;border:1px solid #f5daca;border-radius:20px;box-shadow:0 10px 40px #60254124;max-width:min(475px,93vw)}
+.reward>span{border-radius:50%;padding:11px;background:#ffeac5;color:#99591f}
+.reward button{padding:5px;margin-left:auto}
+.reward h3{font-size:16px}
+@media(max-width:1260px){.stattiles button{font-size:13px;gap:6px;padding:12px}.mapGrid{gap:16px}.numbers{gap:5px}.analytics .level{padding:13px}}
+@media(max-width:925px){.stattiles button{flex-wrap:wrap}.stattiles button svg{display:none}.mapGrid{grid-template-columns:1fr}.numbers{grid-template-columns:repeat(15,minmax(0,1fr))}.badgelist{grid-template-columns:1fr 1fr}.analytics .level .flex{gap:7px}}
+@media(max-width:710px){.analytics .summaryTop{padding:16px}.summaryTop>.bar{gap:11px}.summaryTop small{font-size:10px}.stattiles{gap:6px}.stattiles button{justify-content:center;padding:9px 3px;text-align:center;font-size:11px;line-height:1.4;display:flex;flex-direction:column-reverse}.stattiles button b{margin:0;font-size:18px}.analytics .levels{gap:8px}.analytics .level{padding:10px 15px}.analytics .level .mt-5{margin-top:4px}.numbers{grid-template-columns:repeat(6,minmax(0,1fr))}.numbers button{min-height:40px}.resultGrid{grid-template-columns:1fr}.badgelist{gap:6px}.badgelist span{font-size:12px;padding:10px;gap:6px}.reward{bottom:12px;right:3.5vw;gap:8px;padding:10px}.reward h3{font-size:14px}.analytics h3{font-size:16px}.legend span{font-size:12px}.analytics .mapPanel small{font-size:11px}.analytics .tag{font-size:12px}}

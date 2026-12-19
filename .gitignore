@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.docx
+*.zip
+*.png
+data/offline.js
+.env*
+*.log
+__pycache__/
+.vite/

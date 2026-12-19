@@ -1,0 +1,33 @@
+{
+ "answersScanned": 90,
+ "entries": 541,
+ "byCategory": {
+  "3": 78,
+  "0": 90,
+  "2": 216,
+  "4": 75,
+  "5": 47,
+  "1": 35
+ },
+ "excludedNonDates": [
+  [
+   926,
+   1080
+  ],
+  [
+   937,
+   1303
+  ],
+  [
+   1686,
+   1000
+  ],
+  [
+   2715,
+   1000
+  ]
+ ],
+ "sourceOffsetsChecked": true,
+ "profiles": 21,
+ "warnings": 35
+}
